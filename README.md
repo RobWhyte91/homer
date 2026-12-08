@@ -141,3 +141,9 @@ pnpm build
 ```
 
 Then your dashboard is ready to use in the `/dist` directory.
+
+## Managed hosting
+
+[CoreHost](https://corehost.io/p/homer?utm_source=github&utm_medium=readme) runs Homer for you as a managed app, with automatic updates and nightly backups, in Australia, the US and Poland.
+
+<a href="https://corehost.io/p/homer?utm_source=github&utm_medium=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.corehost.io/public/v1/apps/homer/badge/price?theme=dark"><img alt="Homer on CoreHost: from US$1.50/mo" src="https://api.corehost.io/public/v1/apps/homer/badge/price?theme=light"></picture></a>
